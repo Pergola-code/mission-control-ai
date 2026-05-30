@@ -1,0 +1,28 @@
+{
+  "cenarios": [
+    {
+      "nome": "Operação Normal",
+      "descricao": "Todos os parâmetros dentro dos limites ideais",
+      "comando": "/cenario normal",
+      "pergunta_sugerida": "Como está a missão agora?"
+    },
+    {
+      "nome": "Temperatura Crítica do Oscilador",
+      "descricao": "Drift do oscilador acima do threshold crítico",
+      "comando": "/cenario critico",
+      "pergunta_sugerida": "O drift do oscilador está afetando a precisão das frotas?"
+    },
+    {
+      "nome": "Degradação Mista",
+      "descricao": "Múltiplos parâmetros em níveis variados",
+      "comando": "/cenario misto",
+      "pergunta_sugerida": "Posso autorizar o início do ciclo autônomo de plantio hoje?"
+    },
+    {
+      "nome": "Margem de Potência Crítica",
+      "descricao": "Risco de apagão do satélite",
+      "comando": "/cenario critico",
+      "pergunta_sugerida": "Qual o risco de perdermos cobertura na região sudeste?"
+    }
+  ]
+}

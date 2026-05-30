@@ -1,0 +1,11 @@
+# Dependências — Mission Control AI | MobilitySat
+# Instale com: pip install -r requirements.txt
+
+# Core — IA e ambiente
+ollama==0.6.2
+python-dotenv==1.2.2
+
+# Interface CLI
+rich==15.0.0
+prompt-toolkit==3.0.52
+pyfiglet==1.0.4
