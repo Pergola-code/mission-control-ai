@@ -152,8 +152,7 @@ Destaques:
 
 ## Demonstração
 
-🎬 **[Assistir demonstração no YouTube](https://www.youtube.com/watch?v=COLE_O_ID_AQUI)**
-> Vídeo configurado como "Não listado". Substitua o link acima após gravar.
+🎬 **[Assistir demonstração no YouTube](https://youtu.be/YpYis2WhvPk?si=7myfZgY_jeM_UFr3)**
 
 ---
 
